@@ -131,3 +131,14 @@ body {
         margin: 0;
     }
 }
+
+#forecast {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+.forecast-item {
+    min-width: 80px;
+    flex-shrink: 0;
+}
