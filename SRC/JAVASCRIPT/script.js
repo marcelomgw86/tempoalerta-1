@@ -72,7 +72,7 @@ function showCurrentDayForecast(forecastJson) {
     const forecastContainer = document.querySelector("#forecast");
     if (!forecastContainer) return;
     forecastContainer.innerHTML = "";
-    const times = ["06:00:00", "12:00:00", "18:00:00"];
+    const times = ["06:00:00", "09:00:00", "12:00:00", "15:00:00", "18:00:00", "21:00:00"];
     const today = new Date().getDate();
     forecastJson.list.forEach((item) => {
         const forecastDate = new Date(item.dt * 1000);
